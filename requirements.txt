@@ -1,0 +1,8 @@
+edge-tts
+pygame
+pdfplumber
+pymupdf
+Pillow
+python-docx
+
+#this was devloped with python 3.11
