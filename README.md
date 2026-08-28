@@ -44,7 +44,7 @@ Install the dependencies `pygame` packages:
 ```bat
 python -m pip install -r E:\natural_reader\requirements.txt -i 
 ```
-or for chinese mirror
+or for Aliyun chinese mirror
 
 ```bat
 python -m pip install -r E:\natural_reader\requirements.txt -i https://mirrors.aliyun.com/pypi/simple
